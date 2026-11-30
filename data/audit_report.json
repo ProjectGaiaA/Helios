@@ -1,51 +1,43 @@
 {
-  "timestamp": "2026-11-29T19:19:15.884566+00:00",
+  "timestamp": "2026-11-30T03:10:15.815980+00:00",
   "verified": 10,
   "attempted": 10,
   "verdict_counts": {
-    "CLEAN": 9,
-    "NO_BASELINE": 1
+    "CLEAN": 7,
+    "NO_BASELINE": 3
   },
   "results": [
     {
       "retailer_id": "shop-solar-kits",
-      "product_id": "rich-solar-alpha-24v-100ah",
-      "variant_id": "43258631848076",
-      "tier": "alpha-4-lite",
-      "sku_stored": "RS-B24100",
+      "product_id": "bluetti-b210-expansion",
+      "variant_id": "42791918633100",
+      "tier": "default",
+      "sku_stored": "P-B210P-US-GY-BL-010",
       "sku_drift": false,
-      "sku_live": "RS-B24100",
+      "sku_live": "P-B210P-US-GY-BL-010",
       "verdict": "CLEAN"
     },
     {
       "retailer_id": "wild-oak-trail",
-      "product_id": "ecoflow-delta-max",
-      "variant_id": "44532345077996",
-      "tier": "ecoflow-delta-max-2000-4-110w-solar-panel",
-      "sku_stored": "DELTAMax2000US114",
+      "product_id": "bluetti-ac240p",
+      "variant_id": "46560101662956",
+      "tier": "ac240p-350w-solar",
+      "sku_stored": null,
       "sku_drift": false,
-      "sku_live": "DELTAMax2000US114",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "rich-solar",
-      "product_id": "rich-solar-alpha-5-pro",
-      "variant_id": "40460663095345",
-      "tier": "5-batteries",
-      "sku_stored": "RS-B5121P-5",
-      "sku_drift": false,
-      "sku_live": "RS-B5121P-5",
-      "verdict": "CLEAN"
+      "sku_live": null,
+      "verdict": "NO_BASELINE",
+      "detail": "hops agree but stored row has no sku - drift not evaluable"
     },
     {
       "retailer_id": "shop-solar-kits",
-      "product_id": "ecoflow-smart-generator-4000",
-      "variant_id": "43492014194828",
-      "tier": "default",
-      "sku_stored": "EFSG4000-US-EPA",
+      "product_id": "rich-solar-mega-400",
+      "variant_id": "46271452610700",
+      "tier": "10-solar-panels",
+      "sku_stored": null,
       "sku_drift": false,
-      "sku_live": "EFSG4000-US-EPA",
-      "verdict": "CLEAN"
+      "sku_live": null,
+      "verdict": "NO_BASELINE",
+      "detail": "hops agree but stored row has no sku - drift not evaluable"
     },
     {
       "retailer_id": "shop-solar-kits",
@@ -59,39 +51,29 @@
     },
     {
       "retailer_id": "shop-solar-kits",
-      "product_id": "ecoflow-river-2-pro",
-      "variant_id": "41737132769420",
-      "tier": "ecoflow-river-2-pro-160w-solar-panel",
-      "sku_stored": "RIVER2PRO-160-1-US",
+      "product_id": "rich-solar-alpha-12v-200ah",
+      "variant_id": "43258589872268",
+      "tier": "alpha-2",
+      "sku_stored": "RS-B122S",
       "sku_drift": false,
-      "sku_live": "RIVER2PRO-160-1-US",
+      "sku_live": "RS-B122S",
+      "verdict": "CLEAN"
+    },
+    {
+      "retailer_id": "shop-solar-kits",
+      "product_id": "rich-solar-mega-200",
+      "variant_id": "41583364931724",
+      "tier": "default",
+      "sku_stored": "RS-M200",
+      "sku_drift": false,
+      "sku_live": "RS-M200",
       "verdict": "CLEAN"
     },
     {
       "retailer_id": "wild-oak-trail",
-      "product_id": "ecoflow-delta-max",
-      "variant_id": "44532344914156",
-      "tier": "ecoflow-delta-max-portable-power-station-main-unit-only",
-      "sku_stored": "DELTA2000-US",
-      "sku_drift": false,
-      "sku_live": "DELTA2000-US",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "wild-oak-trail",
-      "product_id": "rich-solar-mega-400",
-      "variant_id": "43618484912364",
-      "tier": "10-solar-panels",
-      "sku_stored": "RS-M400-10",
-      "sku_drift": false,
-      "sku_live": "RS-M400-10",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "wild-oak-trail",
-      "product_id": "bluetti-ac200l",
-      "variant_id": "46535814480108",
-      "tier": "ac200l-b300k-battery",
+      "product_id": "bluetti-ac180",
+      "variant_id": "46555231060204",
+      "tier": "ac180p-charger-1",
       "sku_stored": null,
       "sku_drift": false,
       "sku_live": null,
@@ -99,20 +81,42 @@
       "detail": "hops agree but stored row has no sku - drift not evaluable"
     },
     {
-      "retailer_id": "wild-oak-trail",
+      "retailer_id": "rich-solar",
       "product_id": "rich-solar-mega-400",
-      "variant_id": "43618484879596",
-      "tier": "8-solar-panels",
-      "sku_stored": "RS-M400-8",
+      "variant_id": "41033316794417",
+      "tier": "36-panels",
+      "sku_stored": "RS-M400-36",
       "sku_drift": false,
-      "sku_live": "RS-M400-8",
+      "sku_live": "RS-M400-36",
+      "verdict": "CLEAN"
+    },
+    {
+      "retailer_id": "rich-solar",
+      "product_id": "rich-solar-mega-410",
+      "variant_id": "41033316073521",
+      "tier": "36-panels",
+      "sku_stored": "RS-M410-36",
+      "sku_drift": false,
+      "sku_live": "RS-M410-36",
+      "verdict": "CLEAN"
+    },
+    {
+      "retailer_id": "wild-oak-trail",
+      "product_id": "lion-ut-1300",
+      "variant_id": "31599398584410",
+      "tier": "default",
+      "sku_stored": "50170171",
+      "sku_drift": false,
+      "sku_live": "50170171",
       "verdict": "CLEAN"
     }
   ],
   "alarms": [],
-  "notices": [],
+  "notices": [
+    "QUOTE_NOT_FOUND: lion-ut-1300 at wild-oak-trail - specs.capacity_quotes text is not present in the live listing; re-transcribe it"
+  ],
   "errors": [],
-  "live_requests_used": 16,
+  "live_requests_used": 20,
   "budget": 25,
   "params": {
     "all": false,
