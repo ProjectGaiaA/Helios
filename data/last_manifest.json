@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-01T10:22:03.805944+00:00",
+  "timestamp": "2026-12-02T08:48:53.754547+00:00",
   "retailers": [
     {
       "retailer_id": "shop-solar-kits",
@@ -9,7 +9,7 @@
       "products_no_sizes": 0,
       "products_priced": 29,
       "products_error": 0,
-      "prices_collected": 82,
+      "prices_collected": 83,
       "anomalies": [],
       "price_records": {
         "ecoflow-delta-max:shop-solar-kits": {
@@ -105,10 +105,11 @@
           "alpha-5-pro-self-heating-6-batteries": 8989.0
         },
         "rich-solar-mega-200:shop-solar-kits": {
-          "default": 199.0
+          "silver": 189.99,
+          "all-black": 189.99
         },
         "rich-solar-mega-250:shop-solar-kits": {
-          "default": 299.99
+          "default": 219.99
         },
         "rich-solar-mega-400:shop-solar-kits": {
           "8-solar-panels": 2499.99,
@@ -117,7 +118,7 @@
         },
         "rich-solar-mega-410:shop-solar-kits": {
           "8-solar-panels": 2599.99,
-          "10-solar-panels": 3199.99,
+          "10-solar-panels": 3069.99,
           "12-solar-panels": 3699.99
         },
         "rich-solar-mega-200-briefcase:shop-solar-kits": {
@@ -353,7 +354,7 @@
       "health": "degraded"
     }
   ],
-  "total_prices_collected": 178,
+  "total_prices_collected": 179,
   "total_anomalies": 0,
   "anomalies": [],
   "prices": {
@@ -450,10 +451,11 @@
       "alpha-5-pro-self-heating-6-batteries": 8989.0
     },
     "rich-solar-mega-200:shop-solar-kits": {
-      "default": 199.0
+      "silver": 189.99,
+      "all-black": 189.99
     },
     "rich-solar-mega-250:shop-solar-kits": {
-      "default": 299.99
+      "default": 219.99
     },
     "rich-solar-mega-400:shop-solar-kits": {
       "8-solar-panels": 2499.99,
@@ -462,7 +464,7 @@
     },
     "rich-solar-mega-410:shop-solar-kits": {
       "8-solar-panels": 2599.99,
-      "10-solar-panels": 3199.99,
+      "10-solar-panels": 3069.99,
       "12-solar-panels": 3699.99
     },
     "rich-solar-mega-200-briefcase:shop-solar-kits": {
