@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-03T13:26:22.892623+00:00",
+  "timestamp": "2026-12-03T21:23:17.400813+00:00",
   "retailers": [
     {
       "retailer_id": "shop-solar-kits",
@@ -77,14 +77,14 @@
           "default": 799.0
         },
         "rich-solar-alpha-12v-100ah:shop-solar-kits": {
-          "alpha-1": 499.99,
-          "alpha-1-lite": 399.99,
-          "alpha-1-pro": 599.99
+          "alpha-1": 449.0,
+          "alpha-1-lite": 359.0,
+          "alpha-1-pro": 529.0
         },
         "rich-solar-alpha-12v-200ah:shop-solar-kits": {
-          "alpha-2": 999.99,
-          "alpha-2-lite": 799.99,
-          "alpha-2-pro": 1199.99
+          "alpha-2": 889.0,
+          "alpha-2-lite": 709.0,
+          "alpha-2-pro": 1069.0
         },
         "rich-solar-alpha-24v-100ah:shop-solar-kits": {
           "alpha-4-self-heating-and-bluetooth": 899.99,
@@ -125,7 +125,7 @@
           "default": 259.88
         },
         "rich-solar-mppt-40a:shop-solar-kits": {
-          "default": 159.99
+          "default": 142.0
         },
         "eg4-ll-s-48v-100ah:shop-solar-kits": {
           "1-battery-only": 1536.99,
@@ -423,14 +423,14 @@
       "default": 799.0
     },
     "rich-solar-alpha-12v-100ah:shop-solar-kits": {
-      "alpha-1": 499.99,
-      "alpha-1-lite": 399.99,
-      "alpha-1-pro": 599.99
+      "alpha-1": 449.0,
+      "alpha-1-lite": 359.0,
+      "alpha-1-pro": 529.0
     },
     "rich-solar-alpha-12v-200ah:shop-solar-kits": {
-      "alpha-2": 999.99,
-      "alpha-2-lite": 799.99,
-      "alpha-2-pro": 1199.99
+      "alpha-2": 889.0,
+      "alpha-2-lite": 709.0,
+      "alpha-2-pro": 1069.0
     },
     "rich-solar-alpha-24v-100ah:shop-solar-kits": {
       "alpha-4-self-heating-and-bluetooth": 899.99,
@@ -471,7 +471,7 @@
       "default": 259.88
     },
     "rich-solar-mppt-40a:shop-solar-kits": {
-      "default": 159.99
+      "default": 142.0
     },
     "eg4-ll-s-48v-100ah:shop-solar-kits": {
       "1-battery-only": 1536.99,
