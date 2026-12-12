@@ -1,68 +1,49 @@
 {
-  "timestamp": "2026-12-11T11:19:02.771378+00:00",
+  "timestamp": "2026-12-12T04:17:21.742086+00:00",
   "verified": 8,
   "attempted": 10,
   "verdict_counts": {
-    "CLEAN": 6,
-    "UNRESOLVED": 2,
-    "NO_BASELINE": 2
+    "NO_BASELINE": 4,
+    "CLEAN": 4,
+    "UNRESOLVED": 2
   },
   "results": [
     {
       "retailer_id": "wild-oak-trail",
-      "product_id": "rich-solar-mega-200-briefcase",
-      "variant_id": "45166261240044",
-      "tier": "rich-solar-200-watt-12v-briefcase-panel-only",
-      "sku_stored": "RS-X200B",
+      "product_id": "bluetti-ac200l",
+      "variant_id": "46535814545644",
+      "tier": "ac200l-2-b300k-batteries-d300s",
+      "sku_stored": null,
       "sku_drift": false,
-      "sku_live": "RS-X200B",
-      "verdict": "CLEAN"
+      "sku_live": null,
+      "verdict": "NO_BASELINE",
+      "detail": "hops agree but stored row has no sku - drift not evaluable"
     },
     {
-      "retailer_id": "wild-oak-trail",
-      "product_id": "lion-ut-1300",
-      "variant_id": "31599398584410",
-      "tier": "default",
-      "sku_stored": "50170171",
+      "retailer_id": "shop-solar-kits",
+      "product_id": "ecoflow-delta-max",
+      "variant_id": "41677437730956",
+      "tier": "delta-max-quad-kit-4-x-200w-rigid-panels",
+      "sku_stored": "DELTA-MAX-QUAD",
       "sku_drift": false,
-      "sku_live": "50170171",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "rich-solar",
-      "product_id": "rich-solar-alpha-5-pro",
-      "variant_id": "40460662997041",
-      "tier": "2-batteries",
-      "sku_stored": "RS-B5121P-2",
-      "sku_drift": false,
-      "sku_live": "RS-B5121P-2",
+      "sku_live": "DELTA-MAX-QUAD",
       "verdict": "CLEAN"
     },
     {
       "retailer_id": "alte-store",
-      "product_id": "midnite-mnpv12",
-      "variant_id": "46166701768923",
+      "product_id": "midnite-mnpowerflo16",
+      "variant_id": "46166697574619",
       "tier": "default",
-      "sku_stored": "MNPV12",
+      "sku_stored": "MNPowerFlo16",
       "sku_drift": false,
       "verdict": "UNRESOLVED",
       "detail": "live source unavailable (see errors)"
     },
     {
-      "retailer_id": "shop-solar-kits",
-      "product_id": "ecoflow-delta-max",
-      "variant_id": "41674491560076",
-      "tier": "delta-max-base-camp-kit-4-x-200w-panels-emp-bag",
-      "sku_stored": "DELTA-MAX-BASECAMP",
-      "sku_drift": false,
-      "sku_live": "DELTA-MAX-BASECAMP",
-      "verdict": "CLEAN"
-    },
-    {
       "retailer_id": "wild-oak-trail",
-      "product_id": "ecoflow-delta-max",
-      "variant_id": "45092885299436",
-      "tier": "ecoflow-delta-max-with-2x-100w-12v-solar-panel-bundle",
+      "product_id": "bluetti-ac180",
+      "variant_id": "46537846030572",
+      "tier": "ac180-sp100l-100w-solar-panel",
       "sku_stored": null,
       "sku_drift": false,
       "sku_live": null,
@@ -71,19 +52,9 @@
     },
     {
       "retailer_id": "wild-oak-trail",
-      "product_id": "ecoflow-river-3",
-      "variant_id": "46868877508844",
-      "tier": "default",
-      "sku_stored": "EFRIVER3-US",
-      "sku_drift": false,
-      "sku_live": "EFRIVER3-US",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "wild-oak-trail",
-      "product_id": "ecoflow-smart-generator-4000",
-      "variant_id": "45712425681132",
-      "tier": "ecoflow-smart-generator-4000-dual-fuel-with-delta-pro-3",
+      "product_id": "bluetti-ac180",
+      "variant_id": "46537846096108",
+      "tier": "ac180-2-200w-solar-panels",
       "sku_stored": null,
       "sku_drift": false,
       "sku_live": null,
@@ -92,12 +63,22 @@
     },
     {
       "retailer_id": "shop-solar-kits",
-      "product_id": "ecoflow-river-3",
-      "variant_id": "43432948236428",
-      "tier": "basecamp-kit-1-x-100w-folding-panel",
-      "sku_stored": "RIVER-3-BASECAMP",
+      "product_id": "rich-solar-mega-410",
+      "variant_id": "46271524307084",
+      "tier": "12-solar-panels",
+      "sku_stored": "RS-M410-12",
       "sku_drift": false,
-      "sku_live": "RIVER-3-BASECAMP",
+      "sku_live": "RS-M410-12",
+      "verdict": "CLEAN"
+    },
+    {
+      "retailer_id": "shop-solar-kits",
+      "product_id": "ecoflow-delta-pro-3",
+      "variant_id": "46524781133964",
+      "tier": "hex-kit-6-x-200w-rigid-panels",
+      "sku_stored": "ECOFLOW-DELTA-PRO-3-HEX",
+      "sku_drift": false,
+      "sku_live": "ECOFLOW-DELTA-PRO-3-HEX",
       "verdict": "CLEAN"
     },
     {
@@ -109,17 +90,36 @@
       "sku_drift": false,
       "verdict": "UNRESOLVED",
       "detail": "live source unavailable (see errors)"
+    },
+    {
+      "retailer_id": "wild-oak-trail",
+      "product_id": "bluetti-ac240p",
+      "variant_id": "46560101630188",
+      "tier": "ac240p-200w-solar",
+      "sku_stored": null,
+      "sku_drift": false,
+      "sku_live": null,
+      "verdict": "NO_BASELINE",
+      "detail": "hops agree but stored row has no sku - drift not evaluable"
+    },
+    {
+      "retailer_id": "wild-oak-trail",
+      "product_id": "ecoflow-delta-max",
+      "variant_id": "44532345012460",
+      "tier": "ecoflow-delta-max-2000-2-110w-solar-panel",
+      "sku_stored": "DELTAMax2000US112",
+      "sku_drift": false,
+      "sku_live": "DELTAMax2000US112",
+      "verdict": "CLEAN"
     }
   ],
   "alarms": [],
-  "notices": [
-    "QUOTE_NOT_FOUND: lion-ut-1300 at wild-oak-trail - specs.capacity_quotes text is not present in the live listing; re-transcribe it"
-  ],
+  "notices": [],
   "errors": [
-    "HTTP 404 for https://www.altestore.com/products/midnite-solar-mnpv12-solar-array-combiner.json?_hb=1796987972283",
-    "HTTP 404 for https://www.altestore.com/products/enphase-sc200d111c240us01-iq-system-controller-3.json?_hb=1796988029352"
+    "HTTP 404 for https://www.altestore.com/products/midnite-solar-mnpowerflo16-16-kwh-48volt-wall-floor-mount-lfp-lithium-battery.json?_hb=1797049056620",
+    "HTTP 404 for https://www.altestore.com/products/enphase-sc200d111c240us01-iq-system-controller-3.json?_hb=1797049094481"
   ],
-  "live_requests_used": 18,
+  "live_requests_used": 16,
   "budget": 25,
   "params": {
     "all": false,
