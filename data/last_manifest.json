@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-15T15:52:04.809751+00:00",
+  "timestamp": "2026-12-16T05:15:25.785959+00:00",
   "retailers": [
     {
       "retailer_id": "shop-solar-kits",
@@ -105,8 +105,8 @@
           "alpha-5-pro-self-heating-6-batteries": 8989.0
         },
         "rich-solar-mega-200:shop-solar-kits": {
-          "silver": 189.99,
-          "all-black": 189.99
+          "silver": 199.99,
+          "all-black": 199.99
         },
         "rich-solar-mega-250:shop-solar-kits": {
           "default": 219.99
@@ -451,8 +451,8 @@
       "alpha-5-pro-self-heating-6-batteries": 8989.0
     },
     "rich-solar-mega-200:shop-solar-kits": {
-      "silver": 189.99,
-      "all-black": 189.99
+      "silver": 199.99,
+      "all-black": 199.99
     },
     "rich-solar-mega-250:shop-solar-kits": {
       "default": 219.99
