@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-28T21:40:56.610711+00:00",
+  "timestamp": "2026-12-29T04:10:22.393978+00:00",
   "verified": 10,
   "attempted": 10,
   "verdict_counts": {
@@ -9,79 +9,19 @@
   "results": [
     {
       "retailer_id": "shop-solar-kits",
-      "product_id": "enphase-iq-system-controller-3",
-      "variant_id": "42622983635084",
-      "tier": "default",
-      "sku_stored": "EN-SC200D111C240US01",
+      "product_id": "anker-solix-f2600",
+      "variant_id": "43775623004300",
+      "tier": "anker-solix-f2600-expansion-battery",
+      "sku_stored": "B178111L",
       "sku_drift": false,
-      "sku_live": "EN-SC200D111C240US01",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "shop-solar-kits",
-      "product_id": "ecoflow-delta-pro-ultra",
-      "variant_id": "42007015915660",
-      "tier": "delta-pro-ultra-inverter-2-x-battery-12kwh",
-      "sku_stored": "EFDPUPCS-2-BP",
-      "sku_drift": false,
-      "sku_live": "EFDPUPCS-2-BP",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "shop-solar-kits",
-      "product_id": "ecoflow-delta-pro-ultra",
-      "variant_id": "42007015948428",
-      "tier": "delta-pro-ultra-inverter-3-x-battery-18kwh",
-      "sku_stored": "EFDPUPCS-3-BP",
-      "sku_drift": false,
-      "sku_live": "EFDPUPCS-3-BP",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "shop-solar-kits",
-      "product_id": "rich-solar-mega-250",
-      "variant_id": "41919754109068",
-      "tier": "default",
-      "sku_stored": "RS-M250",
-      "sku_drift": false,
-      "sku_live": "RS-M250",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "wild-oak-trail",
-      "product_id": "ecoflow-delta-max",
-      "variant_id": "44532345209068",
-      "tier": "ecoflow-delta-max-2000-4-160w-solar-panel",
-      "sku_stored": "DELTAMax2000US164",
-      "sku_drift": false,
-      "sku_live": "DELTAMax2000US164",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "rich-solar",
-      "product_id": "rich-solar-alpha-12v-200ah",
-      "variant_id": "39601356472369",
-      "tier": "default",
-      "sku_stored": "RS-B12200",
-      "sku_drift": false,
-      "sku_live": "RS-B12200",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "wild-oak-trail",
-      "product_id": "rich-solar-mega-410",
-      "variant_id": "44039996309740",
-      "tier": "12-solar-panels",
-      "sku_stored": "RS-M410-10",
-      "sku_drift": false,
-      "sku_live": "RS-M410-10",
+      "sku_live": "B178111L",
       "verdict": "CLEAN"
     },
     {
       "retailer_id": "wild-oak-trail",
       "product_id": "bluetti-ac180",
-      "variant_id": "46537846096108",
-      "tier": "ac180-2-200w-solar-panels",
+      "variant_id": "46537845997804",
+      "tier": "ac180-only",
       "sku_stored": null,
       "sku_drift": false,
       "sku_live": null,
@@ -90,29 +30,89 @@
     },
     {
       "retailer_id": "wild-oak-trail",
-      "product_id": "ecoflow-delta-max",
-      "variant_id": "44532345176300",
-      "tier": "ecoflow-delta-max-2000-3-160w-solar-panel",
-      "sku_stored": "DELTAMax2000US163",
+      "product_id": "rich-solar-mega-200-briefcase",
+      "variant_id": "45166261272812",
+      "tier": "rich-solar-200-watt-12v-briefcase-panel-with-controller",
+      "sku_stored": "RS-X200BC",
       "sku_drift": false,
-      "sku_live": "DELTAMax2000US163",
+      "sku_live": "RS-X200BC",
       "verdict": "CLEAN"
     },
     {
       "retailer_id": "shop-solar-kits",
-      "product_id": "ecoflow-delta-max",
-      "variant_id": "41677437632652",
-      "tier": "delta-max-hex-kit-6-x-100w-rigid-panels",
-      "sku_stored": "DELTA-MAX-HEX",
+      "product_id": "bluetti-ac240p",
+      "variant_id": "42792151285900",
+      "tier": "basecamp-kit-2-x-200w-folding-panels-emp-bag",
+      "sku_stored": "BLUETTI-AC240P-BASECAMP",
       "sku_drift": false,
-      "sku_live": "DELTA-MAX-HEX",
+      "sku_live": "BLUETTI-AC240P-BASECAMP",
+      "verdict": "CLEAN"
+    },
+    {
+      "retailer_id": "wild-oak-trail",
+      "product_id": "ecoflow-river-2-pro",
+      "variant_id": "44532079001836",
+      "tier": "ecoflow-river-2-pro-1-220w-portable-solar-panel",
+      "sku_stored": "RIVER2PRO-220-1-US",
+      "sku_drift": false,
+      "sku_live": "RIVER2PRO-220-1-US",
+      "verdict": "CLEAN"
+    },
+    {
+      "retailer_id": "wild-oak-trail",
+      "product_id": "rich-solar-alpha-12v-200ah",
+      "variant_id": "43676366307564",
+      "tier": "default",
+      "sku_stored": "RS-B12200",
+      "sku_drift": false,
+      "sku_live": "RS-B12200",
+      "verdict": "CLEAN"
+    },
+    {
+      "retailer_id": "shop-solar-kits",
+      "product_id": "rich-solar-mega-200",
+      "variant_id": "64272408739980",
+      "tier": "silver",
+      "sku_stored": "RS-M200",
+      "sku_drift": false,
+      "sku_live": "RS-M200",
+      "verdict": "CLEAN"
+    },
+    {
+      "retailer_id": "shop-solar-kits",
+      "product_id": "midnite-mnpv12",
+      "variant_id": "31267132571788",
+      "tier": "default",
+      "sku_stored": "MNPV12",
+      "sku_drift": false,
+      "sku_live": "MNPV12",
+      "verdict": "CLEAN"
+    },
+    {
+      "retailer_id": "wild-oak-trail",
+      "product_id": "rich-solar-mega-400",
+      "variant_id": "43618484912364",
+      "tier": "10-solar-panels",
+      "sku_stored": "RS-M400-10",
+      "sku_drift": false,
+      "sku_live": "RS-M400-10",
+      "verdict": "CLEAN"
+    },
+    {
+      "retailer_id": "shop-solar-kits",
+      "product_id": "ecoflow-delta-pro-3",
+      "variant_id": "43048314830988",
+      "tier": "nomad-kit-2-x-200w-folding-panels",
+      "sku_stored": "ECOFLOW-DELTA-PRO-3-NOMAD",
+      "sku_drift": false,
+      "sku_live": "ECOFLOW-DELTA-PRO-3-NOMAD",
       "verdict": "CLEAN"
     }
   ],
   "alarms": [],
   "notices": [],
   "errors": [],
-  "live_requests_used": 16,
+  "live_requests_used": 20,
   "budget": 25,
   "params": {
     "all": false,
