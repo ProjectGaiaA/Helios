@@ -1,59 +1,82 @@
 {
-  "timestamp": "2026-12-31T18:43:49.033592+00:00",
+  "timestamp": "2027-01-01T02:18:33.032774+00:00",
   "verified": 10,
   "attempted": 10,
   "verdict_counts": {
-    "CLEAN": 10
+    "NO_BASELINE": 2,
+    "CLEAN": 8
   },
   "results": [
     {
+      "retailer_id": "wild-oak-trail",
+      "product_id": "bluetti-ac180",
+      "variant_id": "46555231027436",
+      "tier": "ac180p-350w-solar-panel",
+      "sku_stored": null,
+      "sku_drift": false,
+      "sku_live": null,
+      "verdict": "NO_BASELINE",
+      "detail": "hops agree but stored row has no sku - drift not evaluable"
+    },
+    {
+      "retailer_id": "shop-solar-kits",
+      "product_id": "eg4-lifepower4",
+      "variant_id": "43287020535948",
+      "tier": "default",
+      "sku_stored": "1511105",
+      "sku_drift": false,
+      "sku_live": "1511105",
+      "verdict": "CLEAN"
+    },
+    {
+      "retailer_id": "shop-solar-kits",
+      "product_id": "enphase-iq-battery-5p",
+      "variant_id": "42621468999820",
+      "tier": "default",
+      "sku_stored": "IQBATTERY-5P-1P-NA",
+      "sku_drift": false,
+      "sku_live": "IQBATTERY-5P-1P-NA",
+      "verdict": "CLEAN"
+    },
+    {
+      "retailer_id": "wild-oak-trail",
+      "product_id": "bluetti-ac200l",
+      "variant_id": "46535814480108",
+      "tier": "ac200l-b300k-battery",
+      "sku_stored": null,
+      "sku_drift": false,
+      "sku_live": null,
+      "verdict": "NO_BASELINE",
+      "detail": "hops agree but stored row has no sku - drift not evaluable"
+    },
+    {
       "retailer_id": "shop-solar-kits",
       "product_id": "anker-solix-f2600",
-      "variant_id": "41836471582860",
-      "tier": "anker-solix-f2600-main-unit-only",
-      "sku_stored": "A1781111",
+      "variant_id": "41837963509900",
+      "tier": "basecamp-kit-1-x-200w-folding-panel-emp-bag",
+      "sku_stored": "ANKER-F2600-BASECAMP-KIT",
       "sku_drift": false,
-      "sku_live": "A1781111",
+      "sku_live": "ANKER-F2600-BASECAMP-KIT",
       "verdict": "CLEAN"
     },
     {
-      "retailer_id": "shop-solar-kits",
-      "product_id": "ecoflow-river-3",
-      "variant_id": "43432948301964",
-      "tier": "river-3-main-unit-only",
-      "sku_stored": "EFRIVER3-US",
-      "sku_drift": false,
-      "sku_live": "EFRIVER3-US",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "shop-solar-kits",
+      "retailer_id": "wild-oak-trail",
       "product_id": "ecoflow-delta-max",
-      "variant_id": "41677437632652",
-      "tier": "delta-max-hex-kit-6-x-100w-rigid-panels",
-      "sku_stored": "DELTA-MAX-HEX",
+      "variant_id": "45092900864236",
+      "tier": "ecoflow-delta-max-smart-generator-dual-fuel",
+      "sku_stored": "DM2000-DG200",
       "sku_drift": false,
-      "sku_live": "DELTA-MAX-HEX",
+      "sku_live": "DM2000-DG200",
       "verdict": "CLEAN"
     },
     {
       "retailer_id": "shop-solar-kits",
       "product_id": "ecoflow-delta-pro-ultra",
-      "variant_id": "42007016046732",
-      "tier": "delta-pro-ultra-inverter-1-x-6kwh-battery-smart-home-panel-2",
-      "sku_stored": "EFDPU-BP-SHP2-US",
+      "variant_id": "42007015948428",
+      "tier": "delta-pro-ultra-inverter-3-x-battery-18kwh",
+      "sku_stored": "EFDPUPCS-3-BP",
       "sku_drift": false,
-      "sku_live": "EFDPU-BP-SHP2-US",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "rich-solar",
-      "product_id": "rich-solar-alpha-5-pro",
-      "variant_id": "40460663095345",
-      "tier": "5-batteries",
-      "sku_stored": "RS-B5121P-5",
-      "sku_drift": false,
-      "sku_live": "RS-B5121P-5",
+      "sku_live": "EFDPUPCS-3-BP",
       "verdict": "CLEAN"
     },
     {
@@ -68,42 +91,22 @@
     },
     {
       "retailer_id": "shop-solar-kits",
-      "product_id": "rich-solar-mega-250",
-      "variant_id": "41919754109068",
-      "tier": "default",
-      "sku_stored": "RS-M250",
-      "sku_drift": false,
-      "sku_live": "RS-M250",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "shop-solar-kits",
-      "product_id": "rich-solar-mega-400",
-      "variant_id": "46271452577932",
-      "tier": "8-solar-panels",
-      "sku_stored": "RS-M400-8",
-      "sku_drift": false,
-      "sku_live": "RS-M400-8",
-      "verdict": "CLEAN"
-    },
-    {
-      "retailer_id": "shop-solar-kits",
       "product_id": "eg4-ll-s-48v-100ah",
-      "variant_id": "41798635651212",
-      "tier": "5-batteries-6-slot-rack",
-      "sku_stored": "EG4-1511082-5",
+      "variant_id": "41798635520140",
+      "tier": "2-batteries-only",
+      "sku_stored": "EG4-1511082-2",
       "sku_drift": false,
-      "sku_live": "EG4-1511082-5",
+      "sku_live": "EG4-1511082-2",
       "verdict": "CLEAN"
     },
     {
       "retailer_id": "wild-oak-trail",
-      "product_id": "ecoflow-delta-max",
-      "variant_id": "44532345241836",
-      "tier": "ecoflow-delta-max-2000-1-220w-solar-panel",
-      "sku_stored": "TMR310-MS430-US",
+      "product_id": "rich-solar-mega-400",
+      "variant_id": "43618484879596",
+      "tier": "8-solar-panels",
+      "sku_stored": "RS-M400-8",
       "sku_drift": false,
-      "sku_live": "TMR310-MS430-US",
+      "sku_live": "RS-M400-8",
       "verdict": "CLEAN"
     }
   ],
